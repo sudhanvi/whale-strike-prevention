@@ -1,0 +1,9 @@
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+matplotlib>=3.7
+# Optional but recommended:
+# earthengine-api    # for real NOAA AVHRR SST data (requires GEE account)
+# sentinelhub        # for Sentinel-2 10m imagery
+# pyproj             # for proper geodetic calculations
+# requests           # for live AIS API integration (BarentsWatch, MarineTraffic)

@@ -1,0 +1,14 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Large model file
+outputs/whale_classifier_model.pkl
+
+# OS
+.DS_Store
+Thumbs.db
